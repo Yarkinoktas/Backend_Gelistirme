@@ -16,7 +16,7 @@ Node.js ve Express.js ile geliştirilmiş 1. hafta staj projesi. Görev oluştur
 
 ## Kurulum
 ```
-git clone https://github.com/Yarkinoktas/Taskflow.git
+git clone https://github.com/Yarkinoktas/Backend_Gelistirme.git
 cd taskflow
 npm install
 node server.js
