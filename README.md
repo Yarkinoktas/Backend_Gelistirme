@@ -27,3 +27,6 @@ node server.js
 
 ## Notlar
 Veriler bellekte tutulur, sunucu yeniden başlatıldığında sıfırlanır.
+
+## Dokümantasyon
+Detaylı tanıtım için: [docs/PROJE_TANITIMI.md](docs/PROJE_TANITIMI.md)
