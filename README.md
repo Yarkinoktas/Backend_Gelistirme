@@ -29,4 +29,4 @@ node server.js
 Veriler bellekte tutulur, sunucu yeniden başlatıldığında sıfırlanır.
 
 ## Dokümantasyon
-Detaylı tanıtım için: [PROJE_TANITIMI.md](PROJE_TANITIMI.md)
+Detaylı tanıtım için: [Backend Geliştirme Proje Envanteri-Tanıtım Dökümanı .md](Backend Geliştirme Proje Envanteri-Tanıtım Dökümanı .md)
